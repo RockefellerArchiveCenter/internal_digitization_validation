@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.0.4](https://github.com/RockefellerArchiveCenter/internal_digitization_validation/compare/v1.0.3...v1.0.4) (2026-12-07)
+
+
+### Bug Fixes
+
+* **deps:** Scheduled dependency updates ([1d61923](https://github.com/RockefellerArchiveCenter/internal_digitization_validation/commit/1d61923654347e6f000dc057b08461e1c9e53181))
+* **deps:** Scheduled dependency updates ([47e91e6](https://github.com/RockefellerArchiveCenter/internal_digitization_validation/commit/47e91e6321f90b05c0e0bb62d91b929297e57856))
+
 ## [1.0.3](https://github.com/RockefellerArchiveCenter/internal_digitization_validation/compare/v1.0.2...v1.0.3) (2026-11-19)
 
 
